@@ -1,3 +1,14 @@
 :root {
     --font-family: 'Inter', sans-serif;
+    --font-text-1:11px;
+    --font-text-menu:14px;
+    --font-text-marquee:84px;
+    --font-color-1:#4C4C4B;
+    --font-color-2:#171717;
+    --font-color-3:#fff;
+    --font-color-price:#676869;
+    --heading-fw-1:400
+    /* =============================================================== */
+
+
 }

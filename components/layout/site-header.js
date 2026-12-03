@@ -1,4 +1,4 @@
-
+import { ctaButton } from '../CTA/cta-button.js';
 
 const MENU = [
 
@@ -182,10 +182,9 @@ class SiteHeader extends HTMLElement {
   }
 
   featureHTML(f) {
-    const buttons = (f.buttons || []).map((b) => `
-      <a href="${b.href}"
-         class="btn rounded-1 px-4 py-2 ${b.style === 'solid' ? 'btn-dark' : 'btn-outline-dark'}">${b.text}</a>
-    `).join('');
+    const buttons = (f.buttons || []).map((b) =>
+      ctaButton({ text: b.text, href: b.href, variant: b.style })
+    ).join('');
 
 
   

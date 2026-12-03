@@ -1,29 +1,259 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/variables.css">
-    <link rel="stylesheet" href="assets/css/reset.css">
-    <link rel="stylesheet" href="components/layout/announcementsBar.css">
-    <link rel="stylesheet" href="components/layout/site-header.css">
-    <link rel="stylesheet" href="components/layout/hero-video.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-</head>
-<body>
-      <announcement-bar></announcement-bar>
-   <site-header transparent></site-header>
-    <hero-video src="/assets/video/video_banner.mp4" poster="/assets/img/hero-poster.jpg">
-</hero-video>
-     <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
-     <script type="module" src="components/layout/announcementBar.js"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="assets/css/variables.css" />
+    <link rel="stylesheet" href="assets/css/reset.css" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="components/layout/announcementsBar.css" />
+    <link rel="stylesheet" href="components/layout/site-header.css" />
+    <link rel="stylesheet" href="components/layout/hero-video.css" />
+    <link rel="stylesheet" href="components/CTA/cta-button.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <announcement-bar></announcement-bar>
+    <site-header transparent></site-header>
+    <hero-video
+      src="/assets/video/video_banner.mp4"
+      poster="/assets/img/hero-poster.jpg"
+    >
+      <div class="content-banner position-relative z-2">
+        <h1 class="hero-title text-white fw-normal text-center">
+          Effortless design.<br />
+          Iconic brands.
+        </h1>
+        <p class="fs-18.9px text-white m-4 text-center fw-normal">
+          Fresh <em><strong>new styles</strong></em> you'll wear on repeat
+        </p>
+        <div class="d-flex justify-content-center gap-3">
+          <cta-button href="/" variant="light">Shop now</cta-button>
+          <cta-button href="/" variant="light">Shop the collection</cta-button>
+        </div>
+      </div>
+    </hero-video>
+    <div class="message-store m-0 p-0 border-0">
+      <div class="container container-message-store">
+        <div class="message msg1-store">
+          <a href="/"
+            ><span class="tag-line">Free shipping on orders over $100</span></a
+          >
+        </div>
+        <div class="vertical-line"></div>
+        <div class="message msg2-store">
+          <a href="/"
+            ><span class="tag-line">Free Click & Collect to US stores*</span></a
+          >
+        </div>
+        <div class="vertical-line"></div>
+        <div class="message msg3-store">
+          <a href="/"
+            ><span class="tag-line">Free and easy domestic returns</span></a
+          >
+        </div>
+      </div>
+    </div>
+
+    <section class="symmetry-section-templ-rich-text">
+      <div class="container container-templ-rich-text">
+        <div class="text-center">
+          <p>
+            This is a demonstration of the
+            <em>Symmetry</em>
+            theme for Shopify.
+            <br />
+            Apparel by
+            <a href="/">Unrecorded</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="symmetry-section-templ-collection">
+      <div class="container">
+        <div
+          class="collection-flex-layout d-flex flex-row flex-wrap align-items-stretch gap-4"
+        >
+          <div class="columns-collection">
+            <div class="columns-collection-img">
+              <a href="/">
+                <img
+                  src="/assets/img/collection01.jpg"
+                  alt=""
+                  width="433"
+                  height="433"
+                />
+              </a>
+            </div>
+            <div class="text-center mt-2 collection-content">
+              <h3>Essentials</h3>
+              <p>
+                Everyones favourites, you'll wear on repeat. <br />New colours
+                for Spring.
+              </p>
+            </div>
+          </div>
+          <div class="columns-collection">
+            <div class="columns-collection-img">
+              <a href="/">
+                <img
+                  src="/assets/img/collection02.webp"
+                  alt=""
+                  width="433"
+                  height="433"
+                />
+              </a>
+            </div>
+            <div class="text-center mt-2 collection-content">
+              <h3>New Knitwear Arrivals</h3>
+              <p>
+                100% extra-fine mulesing free Merino wool. <br />Just $99.
+              </p>
+            </div>
+          </div>
+          <div class="columns-collection">
+            <div class="columns-collection-img">
+              <a href="/">
+                <img
+                  src="/assets/img/collection03.webp"
+                  alt=""
+                  width="433"
+                  height="433"
+                />
+              </a>
+            </div>
+            <div class="text-center mt-2 collection-content">
+              <h3 >The Cropped Jean</h3>
+              <p >
+                Way high. Way cute. And way, way flattering. <br />Introducing
+                our highest rise yet.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="symmetry-section-templ-shop-looking " style="margin-top: 80px;">
+        <img src="/assets/img/shop-looking.jpg" alt="">
+        <div class="text-overplay-shop-looking">
+            <div>
+                Limited Edition
+            </div>
+            <h2>
+                Exude confidence
+            </h2>
+            <p>
+                Shapes designed for modern living
+            </p>
+        </div>
+
+        <div class="slideshow-shop-looking">
+            <div class="slideshow-nav">
+                <button class="slideshow-nav-has-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left" aria-hidden="true" focusable="false" role="presentation"><path d="m15 18-6-6 6-6"></path></svg>
+                </button>
+                <button class="slideshow-nav-has-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false" role="presentation"><path d="m9 18 6-6-6-6"></path></svg>
+                </button>
+            </div>
+            <div class="product-block">
+                <div class="inner-block">
+                    <div class="inner-inner-block">
+                    <a href="/">
+                        <div class="img-label">
+                            <img src="/assets/img/shop-looking-slide1.webp" alt="">
+                        </div>
+                    </a>
+                    <div class="product-block-info">
+                        <div class="iner">
+                            <a href="/">
+                                <div class="product-title">Lambswool Cardigan</div>
+                                <div class="products-price">
+                                    <span class="money">$1022</span>
+                                    <span class="label">Pre-order</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     
+    <section class="symmetry-section-templ-marquee">
+        <div class="container-marqeen">
+             <span class="marquee-content" >
+                <span class="marquee-item marquee-text">
+                    <a href="/">
+                        <span class="marquee-stencil">Shop</span>
+                         New Arrivals
+                    </a>
+                </span>
+                <span class="marquee-item marquee-img">
+                    <img src="/assets/img/salt-yard-scroll-banner.webp" alt="">
+                </span>
+                <span class="marquee-item marquee-countdown">
+                    <span class="countdown-num js-hou">14</span>
+                    <span class="countdown-num js-min">14</span>
+                    <span class="countdown-num js-sec">14</span>
+                </span>
+                <span class="marquee-item marquee-img">
+                    <img src="/assets/img/salt-yard-scroll-banner.webp" alt="">
+                </span>
+             </span>
+        </div>
+        <div class="container-marqeen">
+             <span class="marquee-content" >
+                <span class="marquee-item marquee-text">
+                    <a href="/">
+                        <span class="marquee-stencil">Shop</span>
+                         New Arrivals
+                    </a>
+                </span>
+                <span class="marquee-item marquee-img">
+                    <img src="/assets/img/salt-yard-scroll-banner.webp" alt="">
+                </span>
+                <span class="marquee-item marquee-countdown">
+                    <span class="countdown-num js-hou">14</span>
+                    <span class="countdown-num js-min">14</span>
+                    <span class="countdown-num js-sec">14</span>
+                </span>
+                <span class="marquee-item marquee-img">
+                    <img src="/assets/img/salt-yard-scroll-banner.webp" alt="">
+                </span>
+             </span>
+        </div>
+    </section>
+
+
+
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8-alpha.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+      crossorigin="anonymous"
+    ></script>
+    <script type="module" src="components/layout/announcementBar.js"></script>
     <script type="module" src="components/layout/site-header.js"></script>
     <script type="module" src="components/layout/hero-video.js"></script>
-     <script src="assets/js/countdown-timer.js" ></script>
-
-</body>
+    <script type="module" src="components/CTA/cta-button.js"></script>
+    <script src="assets/js/countdown-timer.js"></script>
+  </body>
 </html>

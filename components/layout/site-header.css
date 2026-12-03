@@ -24,14 +24,14 @@ site-header {
   align-items: center;
   padding: 0 var(--page-gutter);
   background: #fff;
-  color: #111;
+  color: var(--font-color-2);
   transition: background-color .3s, color .3s, box-shadow .3s;
 }
 
 
 site-header[transparent]:not(.is-scrolled):not(.menu-open) .sh {
   background: transparent;
-  color: #fff;
+  color: var(--font-color-3);
 }
 
 site-header.is-scrolled .sh,
@@ -47,7 +47,7 @@ site-header.menu-open .sh {
 .sh-nav {
   align-self: stretch;              
   gap: 2rem;
-  font-size: 14px;
+  font-size: var(--font-text-menu);
 }
 
 .sh-item {
@@ -84,7 +84,7 @@ site-header.menu-open .sh {
   position: absolute;
   top: 100%;
   background: #fff;
-  color: #111;
+  color: var(--font-color-2);
   box-shadow: 0 12px 24px rgba(0, 0, 0, .06);
   opacity: 0;
   visibility: hidden;
@@ -107,11 +107,11 @@ site-header.menu-open .sh {
 .sh-mega a:not(.btn),
 .sh-dropdown a {
   color: #555;
-  font-size: 14px;
+  font-size: var(--font-text-menu);
 }
 .sh-mega a:not(.btn):hover,
 .sh-dropdown a:hover {
-  color: #111;
+  color: var(--font-color-2);
 }
 .sh-mega a.is-sale { color: #d9534f; }
 
@@ -127,7 +127,7 @@ site-header.menu-open .sh {
   font-size: 11px;
   letter-spacing: .12em;
   text-transform: uppercase;
-  color: #888;
+  color: var(--font-text-1);
   margin-bottom: 1.25rem;
 }
 .sh-mega li { margin-bottom: .45rem; }
@@ -161,7 +161,7 @@ site-header.menu-open .sh {
   
 }
 .sh-feature-eyebrow {
-  font-size: 11px;
+  font-size: var(--font-text-1);
   letter-spacing: .12em;
   text-transform: uppercase;
   color: #555;
@@ -175,9 +175,9 @@ site-header.menu-open .sh {
 }
 .sh-feature-text {
   max-width: 460px;
-  font-size: 14px;
+  font-size: var(--font-text-menu);
   line-height: 1.6;
-  color: #666;
+  color: var(--font-color-2);
   margin-bottom: 1.75rem;
 }
 .sh-feature-image {
@@ -212,7 +212,7 @@ site-header[transparent]:not(.is-scrolled):not(.menu-open) .sh-logo .logo-img-tr
   justify-content: flex-end;
   align-items: center;
   gap: 1rem;
-  font-size: 11px;
+  font-size: var(--font-text-1);
 }
 .sh-actions > a {
   display: flex;

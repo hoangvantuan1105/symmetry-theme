@@ -122,7 +122,7 @@ announcement-bar {
   gap: 8px;
   padding: 6px 10px;
   color: #ffffff;
-  font-size: 11px;
+  font-size: var(--font-text-1);
   font-weight: 500;
   user-select: none;
 }
@@ -165,7 +165,7 @@ announcement-bar {
   gap: 12px;
   padding: 10px 14px;
   color: #202020;
-  font-size: 11px;
+  font-size: var(--font-text-1);
   text-decoration: none;
 }
 
