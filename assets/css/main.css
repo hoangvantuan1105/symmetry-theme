@@ -21,6 +21,7 @@
   color: inherit;
   font-size: var(--font-text-1);
   color: var(--font-color-1);
+  line-height: 16.5px;
 }
 
 .vertical-line {
@@ -32,7 +33,8 @@
 .symmetry-section-templ-rich-text {
   margin: 80px 0px 80px 0px;
   p{
-    font-size: 19px;
+    font-size: 18.9px;
+    line-height: 30.24px;
     color:var(--font-color-1);
   }
    a{
@@ -46,7 +48,8 @@
 
 .collection-content{
     h3 {
-        font-size: 23px;
+        font-size: 22.9px;
+        line-height: 27.552px;
         color: var(--font-color-2);
         font-weight: var(--heading-fw-1);
     }
@@ -562,9 +565,149 @@
 
 .symmetry-section-templ-grid-banner {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0,1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 80px 0px 80px 0px;
+
   .gbn-standee {
     max-width: 955px;
     max-height: 720px;
+    overflow: hidden;
+    position: relative;
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.35) 0%,
+        rgba(0, 0, 0, 0.12) 45%,
+        rgba(0, 0, 0, 0) 75%
+      );
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .gbn-content {
+      position: absolute;
+      left: 20px;
+      bottom: 20px;
+      z-index: 2;
+      color: rgb(255, 255, 255);
+    }
+    .gbn-title {
+      font-size: 34px;
+      font-weight: 400;
+      line-height: 37.4px;
+      margin: 0 0 10px;
+      text-shadow: 0 1px 1px rgba(0, 0, 0, 0.15);
+    }
+
+    .gbn-link {
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+      text-decoration-thickness: 1px;
+    }
+
+    > a {
+      display: block;
+      height: 100%;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
   }
 }
+
+.symmetry-section-templ-reading-text {
+
+  width: 100%;
+  .rtx-title {
+    font-size: 28px;
+    font-weight: var(--heading-fw-1);
+    line-height: 33.6px;
+    margin-bottom: 17px;
+  }
+
+  .rtx-para{
+    font-size: 18.9px;
+    font-weight: var(--heading-fw-1);
+    line-height: 30.24px;
+    color:var(--font-color-price) ;
+  }
+}
+
+.symmetry-section-templ-blog-content {
+  margin-top: 60px;
+  margin-bottom: 60px;
+
+  .box-blog-ct {
+    display: flex;
+    gap: 20px;
+
+    .inner-box-bct {
+      flex: 1 1 0;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .link-img-bct {
+      display: block;
+      overflow: hidden;
+      aspect-ratio: 4 / 3; 
+    }
+
+    .img-box-bct {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .link-img-bct:hover .img-box-bct {
+      transform: scale(1.03);
+    }
+
+    .content-box-bct {
+      padding-top: 16px;
+    }
+
+    .title-box-bct {
+      font-size: 22.96px;
+      font-weight: 400;
+      line-height: 27.552px;
+      color: var(--font-color-2);
+      margin: 0 0 10px;
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+
+    .btn-link-bct {
+      display: inline-block;
+      font-size: var(--font-text-menu);
+      font-weight: 400;
+      color: var(--font-color-2);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      transition: opacity 0.2s ease;
+
+      &:hover {
+        opacity: 0.7;
+      }
+    }
+  }
+}
+

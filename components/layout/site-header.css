@@ -48,6 +48,8 @@ site-header.menu-open .sh {
   align-self: stretch;              
   gap: 2rem;
   font-size: var(--font-text-menu);
+  line-height: 21px;
+  font-weight: var(--heading-fw-1);
 }
 
 .sh-item {
@@ -129,6 +131,7 @@ site-header.menu-open .sh {
   text-transform: uppercase;
   color: var(--font-text-1);
   margin-bottom: 1.25rem;
+  line-height: 16.8px;
 }
 .sh-mega li { margin-bottom: .45rem; }
 .sh-card {
@@ -213,6 +216,7 @@ site-header[transparent]:not(.is-scrolled):not(.menu-open) .sh-logo .logo-img-tr
   align-items: center;
   gap: 1rem;
   font-size: var(--font-text-1);
+  line-height: 17.6px;
 }
 .sh-actions > a {
   display: flex;
@@ -220,6 +224,7 @@ site-header[transparent]:not(.is-scrolled):not(.menu-open) .sh-logo .logo-img-tr
 }
 .sh-actions svg.icon {
   margin-left: .4rem;
+  transform: translateY(-2px);
 }
 
 
