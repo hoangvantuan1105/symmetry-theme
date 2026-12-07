@@ -36,3 +36,30 @@ hero-video {
     line-height: 79.2px;
   }
 }
+
+.message-store-only-mobile {
+  display: none;
+}
+@media screen and (max-width:768px){
+    .content-banner {
+
+      .hero-title {
+        font-size: 40px;
+        line-height: 44px;
+      }
+    }
+
+     .container-message-store {
+      display: none;
+    }
+    .message-store-only-mobile {
+      display: block;
+      text-align: center;
+      background:#f4f6f8 ;
+
+      .msg-title-mobile {
+        padding: 8px 0;
+        font-size: 12px;
+      }
+    }
+  }

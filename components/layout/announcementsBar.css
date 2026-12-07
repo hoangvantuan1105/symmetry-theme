@@ -174,3 +174,15 @@ announcement-bar {
   color: #555555;
   white-space: nowrap;
 }
+
+
+
+
+@media screen and (max-width:768px){
+    .announcement-bar-left, .announcement-bar-right  {
+      display: none;
+    }
+    .announcement-bar-middle{
+      flex: 1 1 auto;
+    }
+}
