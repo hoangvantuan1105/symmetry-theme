@@ -6,10 +6,6 @@ announcement-bar {
   font-family: var(--font-primary);
 }
 
-.announcement-bar-inner {
-  padding-left: var(--page-gutter, 1rem) !important;
-  padding-right: var(--page-gutter, 1rem) !important;
-}
 
 
 .announcement-bar-right .loc-dropdown__trigger {

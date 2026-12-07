@@ -2,7 +2,7 @@
 class AnnouncementBar extends HTMLElement {
   connectedCallback() {
     this.innerHTML = `
-     <div class="container-fluid d-flex align-items-center justify-content-between announcement-bar-inner bg-dark text-white py-2">
+     <div class="container-full d-flex align-items-center justify-content-between announcement-bar-inner bg-dark text-white py-2">
          <div class="announcement-bar-left">
              <ul class="d-flex list-unstyled m-0 p-0 gap-2">
                <li>

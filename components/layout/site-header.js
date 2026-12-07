@@ -127,6 +127,7 @@ class SiteHeader extends HTMLElement {
 
     this.innerHTML = `
       <div class="sh">
+        <div class="container-full sh-inner">
         <nav class="sh-nav d-none d-lg-flex">${nav}</nav>
 
         <a href="/" class="sh-logo">
@@ -138,6 +139,7 @@ class SiteHeader extends HTMLElement {
           <a href="/" class="d-none d-md-inline">Account</a>
           <a href="/"><span class="d-none d-md-inline">Search</span><svg class="icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation"><g transform="translate(3 3)" stroke="currentColor" stroke-width="1.5" fill="none" fill-rule="evenodd"><circle cx="7.824" cy="7.824" r="7.824"></circle><path stroke-linecap="square" d="m13.971 13.971 4.47 4.47"></path></g></svg></a>
           <a href="/"><span class="d-none d-md-inline">Cart</span><svg class="icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation"><g fill="none" fill-rule="evenodd"><path d="M0 0h24v24H0z"></path><path d="M15.321 9.5V5.321a3.321 3.321 0 0 0-6.642 0V9.5" stroke="currentColor" stroke-width="1.5"></path><path stroke="currentColor" stroke-width="1.5" d="M5.357 7.705h13.286l1.107 13.563H4.25z"></path></g></svg></a>
+        </div>
         </div>
       </div>
     `;
