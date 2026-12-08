@@ -1606,6 +1606,9 @@
   display: none;
 }
 
+.link-footer-mobile-only {
+  display: none;
+}
 @media (max-width: 768px) {
   .symmetry-section-templ-collection {
     .columns-collection {
@@ -1898,4 +1901,140 @@
   }
 
 
+  .symmetry-section-templ-ig-follow {
+    
+    .box-item-ig-fl {
+    flex-direction: column;
+    gap: 0px;
+    .image-overplay-ig {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    width: 100%;
+    overflow: hidden;
+    height: auto;
+    margin-bottom: 30px;
+    img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    }
+    }
+    .ig-fl-content{
+      h2 {
+        font-size: 22px;
+        line-height: 26.4px;
+      }
+    }
+  }
+  }
+  .symmetry-section-templ-magazine {
+    padding: 0;
+    .maga-title {
+      font-size:17.84px;
+      line-height: 17.84px;
+    }
+    .magazine-row {
+      flex-direction: column;
+
+      .article-inner {
+        .article-title {
+          line-height: 22.944px;
+          font-size: 19.12px;
+        }
+      }
+    }
+  }
+  .symmetry-section-templ-partner {
+    .marquee-img {
+    height: 100px;
+
+    img {
+      max-height: 24px;
+  
+    }
+  }
+  }
+
+  .symmetry-section-templ-address {
+    .map-section {
+      grid-template-columns: 1fr;
+      min-height: auto;
+      gap: 16px;
+      .map-sec-text {
+        padding-top:40px ;
+        padding-bottom: 40px;
+      }
+    }
+  }
+
+  .symmetry-section-templ-icon-w-cap {
+    .flex-columns-icon-w-cap {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      .icon-w-cap {
+        .icon-w-cap-text {
+         font-size: 15.2px;
+      }
+      }
+      
+    }
+  }
+
+
+   .symmetry-footer {
+    .footer-grid {
+      grid-template-columns: 1fr;
+      min-height: auto;
+      gap: 24px; 
+
+      .footer-col {
+        .footer-heading {
+          font-size: 15.28px;
+        }
+
+        .footer-newsletter-form {
+          .footer-submit-btn {
+            width: 100%;
+          }
+        }
+      }
+
+      .link-footer-desktop-only {
+        display: none;
+      }
+
+      .link-footer-mobile-only {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-top: 1px solid #ccc;
+        border-bottom: 1px solid #ccc;
+        padding: 15px 0;
+
+        .footer-heading {
+          margin-bottom: 0;
+        }
+
+        .fa-plus {
+          color: rgba(103, 104, 105, 1);
+           width: 11px;
+           height: 1;
+           font-variation-settings: 'wght' 100;
+        }
+      }
+    }
+
+    .footer-bottom {
+      .footer-bottom-inner {
+        flex-direction: column-reverse;
+      
+      }
+    }
+  }
+  
+
+
 }
+
+
