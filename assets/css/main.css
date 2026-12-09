@@ -144,6 +144,10 @@
   margin: 0 auto;
 }
 
+.product-block ~ .product-block {
+  display: none;
+}
+
 .inner-block,
 .inner-inner-block {
   background-color: #ffffff;
@@ -1594,8 +1598,13 @@
 
 
 
-@media (max-width: 1024px) {
-
+@media (max-width: 1032px) {
+ .hero-title  {
+    margin-bottom: 20px;
+  }
+  .hero-para {
+    margin-bottom: 20px;
+  }
   .text-overplay-shop-looking {
      div {
       margin-bottom: 20px;
@@ -1704,6 +1713,7 @@
   }
 }
 
+
 @media (max-width: 767px) {
 
   .hero-title  {
@@ -1728,15 +1738,28 @@
 
     .slideshow-shop-looking {
       position: static;
+      display: flex;
       padding: 16px var(--container-gutter) 0;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+
+    .slideshow-shop-looking::-webkit-scrollbar {
+      display: none;
     }
 
     .slideshow-nav {
       display: none;
     }
 
-    .product-block {
+    .product-block,
+    .product-block ~ .product-block {
+      display: block;
+      flex: 0 0 82%;
       max-width: none;
+      margin: 0;
+      scroll-snap-align: start;
     }
 
     .product-block::before,
@@ -1750,6 +1773,7 @@
       gap: 20px;
       padding: 16px;
       border: 1px solid #e5e5e5;
+      box-shadow: none;
     }
 
     .inner-inner-block>a {
@@ -2152,6 +2176,5 @@
   
 
 }
-
 
 

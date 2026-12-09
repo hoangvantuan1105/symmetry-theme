@@ -41,6 +41,12 @@ hero-video {
   display: none;
 }
 @media screen and (max-width:768px){
+
+    hero-video {
+    height: 560px;
+    margin-top: -56px;
+    padding-top: 56px;
+  }
     .content-banner {
 
       .hero-title {
