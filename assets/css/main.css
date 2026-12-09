@@ -3,9 +3,7 @@
 }
 
 .container-message-store {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+
   padding-bottom: 12px;
   padding-top: 12px;
 }
@@ -71,6 +69,8 @@
     line-height: 27.552px;
     color: var(--font-color-2);
     font-weight: var(--heading-fw-1);
+    margin-top: 10px;
+    margin-bottom: 10px;
   }
 
   p {
@@ -102,7 +102,7 @@
 }
 
 .text-overplay-shop-looking {
-  position: absolute;
+
   top: 10%;
   left: 4%;
 
@@ -203,8 +203,6 @@
 
 
 .slideshow-nav {
-  display: flex;
-  justify-content: flex-end;
   gap: 8px;
   margin-bottom: 12px;
 }
@@ -258,15 +256,10 @@
 }
 
 .container-marqeen {
-  display: flex;
-  justify-content: center;
-  align-items: center;
   margin: 80px 0px 80px 0px;
 }
 
 .marquee-content {
-  display: flex;
-  align-items: center;
   gap: 24px;
 }
 
@@ -279,10 +272,6 @@
   display: block;
 }
 
-.marquee-countdown {
-  display: inline-flex;
-  align-items: center;
-}
 
 .marquee-text a {
   font-size: 84px;
@@ -630,8 +619,6 @@
 }
 
 .symmetry-section-templ-grid-banner {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
   margin: 80px 0px 80px 0px;
 
   .gbn-standee {
@@ -942,8 +929,7 @@
   background-color: #F7F7F8;
 
   .slider-is-active {
-    display: flex;
-    align-items: center;
+
     padding: 100px 100px;
 
     .reviews-content-col {
@@ -1008,8 +994,6 @@
   }
 
   .slideshow-nav-review-templ {
-    display: flex;
-    align-items: center;
     gap: 24px;
     margin-top: 48px;
     margin-left: -10px;
@@ -1162,8 +1146,6 @@
   padding: 40px 0;
 
   .container-partner {
-    display: flex;
-    align-items: center;
     gap: 80px;
     width: max-content;
   }
@@ -1723,6 +1705,13 @@
 }
 
 @media (max-width: 767px) {
+
+  .hero-title  {
+    margin-bottom: 20px;
+  }
+  .hero-para {
+    margin-bottom: 20px;
+  }
   .symmetry-section-templ-collection {
     .columns-collection {
       flex: 0 0 100%;
@@ -1982,6 +1971,10 @@
       .reviews-images-col {
         padding-left: 0;
 
+         .img-rw {
+        width: 100%;
+        height: auto;
+      }
         .img-rw img {
           width: 100%;
           height: auto;
@@ -2159,7 +2152,6 @@
   
 
 }
-
 
 
 

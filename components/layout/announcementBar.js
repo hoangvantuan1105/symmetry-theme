@@ -2,7 +2,7 @@
 class AnnouncementBar extends HTMLElement {
   connectedCallback() {
     this.innerHTML = `
-     <div class="container-full d-flex align-items-center justify-content-between announcement-bar-inner bg-dark text-white py-2">
+     <div class="container-full d-flex align-items-center justify-content-between announcement-bar-inner  bg-black fg-white py-2">
          <div class="announcement-bar-left">
              <ul class="d-flex list-unstyled m-0 p-0 gap-2">
                <li>
@@ -24,11 +24,11 @@ class AnnouncementBar extends HTMLElement {
              </ul>
          </div> 
         <div class="announcement-bar-middle">
-          <div class="announcement-slider  text-white">
+          <div class="announcement-slider  fg-white">
   <div class="announcement-item is-active">
     <div class="d-flex align-items-center justify-content-center gap-2 flex-wrap">
       <span>Up to 50% off.</span>
-      <a href="#" title="Shop Now" class="text-white text-decoration-underline">
+      <a href="#" title="Shop Now" class="fg-white text-decoration-underline">
         Shop Now
       </a>
       <countdown-timer end-date="2026-12-03T16:31:00+07:00"></countdown-timer>

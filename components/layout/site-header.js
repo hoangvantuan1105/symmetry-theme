@@ -129,13 +129,13 @@ class SiteHeader extends HTMLElement {
       <div class="sh">
         <div class="container-full sh-inner">
         <div class="sh-left">
-          <nav class="sh-nav d-none d-lg-flex">${nav}</nav>
+          <nav class="sh-nav d-none lg:d-flex">${nav}</nav>
 
-          <div class="sh-mobile-tools d-flex d-lg-none">
-            <button type="button" class="sh-icon-btn sh-burger" aria-label="Open menu">
+          <div class="sh-mobile-tools d-flex lg:d-none">
+            <button type="button" class="sh-icon-btn d-inline-flex sh-burger" aria-label="Open menu">
               <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg>
             </button>
-            <a href="/" class="sh-icon-btn" aria-label="Search">
+            <a href="/" class="sh-icon-btn d-inline-flex" aria-label="Search">
               <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g transform="translate(3 3)" stroke="currentColor" stroke-width="1.5" fill="none" fill-rule="evenodd"><circle cx="7.824" cy="7.824" r="7.824"></circle><path stroke-linecap="square" d="m13.971 13.971 4.47 4.47"></path></g></svg>
             </a>
           </div>
@@ -147,12 +147,12 @@ class SiteHeader extends HTMLElement {
         </a>
 
         <div class="sh-actions">
-          <a href="/" class="d-none d-lg-flex">Account</a>
-          <a href="/" class="sh-icon-btn d-lg-none" aria-label="Account">
+          <a href="/" class="d-none lg:d-flex">Account</a>
+          <a href="/" class="sh-icon-btn d-inline-flex lg:d-none" aria-label="Account">
             <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="1.5" fill="none"><circle cx="12" cy="8" r="4.25"></circle><path d="M4 21c0-4.4 3.6-7.25 8-7.25s8 2.85 8 7.25"></path></g></svg>
           </a>
-          <a href="/" class="d-none d-lg-flex"><span>Search</span><svg class="icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation"><g transform="translate(3 3)" stroke="currentColor" stroke-width="1.5" fill="none" fill-rule="evenodd"><circle cx="7.824" cy="7.824" r="7.824"></circle><path stroke-linecap="square" d="m13.971 13.971 4.47 4.47"></path></g></svg></a>
-          <a href="/" class="sh-cart" aria-label="Cart"><span class="d-none d-lg-inline">Cart</span><svg class="icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation"><g fill="none" fill-rule="evenodd"><path d="M0 0h24v24H0z"></path><path d="M15.321 9.5V5.321a3.321 3.321 0 0 0-6.642 0V9.5" stroke="currentColor" stroke-width="1.5"></path><path stroke="currentColor" stroke-width="1.5" d="M5.357 7.705h13.286l1.107 13.563H4.25z"></path></g></svg></a>
+          <a href="/" class="d-none lg:d-flex"><span>Search</span><svg class="icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation"><g transform="translate(3 3)" stroke="currentColor" stroke-width="1.5" fill="none" fill-rule="evenodd"><circle cx="7.824" cy="7.824" r="7.824"></circle><path stroke-linecap="square" d="m13.971 13.971 4.47 4.47"></path></g></svg></a>
+          <a href="/" class="sh-cart d-flex" aria-label="Cart"><span class="d-none lg:d-inline">Cart</span><svg class="icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation"><g fill="none" fill-rule="evenodd"><path d="M0 0h24v24H0z"></path><path d="M15.321 9.5V5.321a3.321 3.321 0 0 0-6.642 0V9.5" stroke="currentColor" stroke-width="1.5"></path><path stroke="currentColor" stroke-width="1.5" d="M5.357 7.705h13.286l1.107 13.563H4.25z"></path></g></svg></a>
         </div>
         </div>
       </div>
@@ -171,7 +171,7 @@ class SiteHeader extends HTMLElement {
 
   megaHTML(mega) {
     const columns = (mega.columns || []).map((col) => `
-      <div class="col-lg-3">
+      <div class="lg:col-3">
         <p class="sh-mega-title">${col.title}</p>
         <ul class="list-unstyled mb-0">
           ${col.links.map((l) => `
@@ -190,7 +190,7 @@ class SiteHeader extends HTMLElement {
         <div class="container py-4">
           <div class="row">
             ${columns}
-            ${promos ? `<div class="col-lg-6 ms-auto"><div class="row g-4">${promos}</div></div>` : ''}
+            ${promos ? `<div class="lg:col-6 ms-auto"><div class="row g-4">${promos}</div></div>` : ''}
           </div>
         </div>
       </div>
@@ -228,7 +228,7 @@ cardsHTML(cards) {
   return `
     <div class="sh-mega">
       <div class="container py-4">
-        <div class="row row-cols-lg-${perRow} g-4">
+        <div class="row lg:row-cols-${perRow} g-4">
           ${items.map((c) => `<div class="col">${this.cardHTML(c, ratio)}</div>`).join('')}
         </div>
       </div>

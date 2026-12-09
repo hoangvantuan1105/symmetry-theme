@@ -220,7 +220,6 @@ site-header[transparent]:not(.is-scrolled):not(.menu-open) .sh-logo .logo-img-tr
   line-height: 17.6px;
 }
 .sh-actions > a {
-  display: flex;
   align-items: center;
 }
 .sh-actions svg.icon {
@@ -246,7 +245,6 @@ site-header[transparent]:not(.is-scrolled):not(.menu-open) .sh-logo .logo-img-tr
 }
 
 .sh-icon-btn {
-  display: inline-flex;
   align-items: center;
   justify-content: center;
   width: 40px;

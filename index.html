@@ -5,8 +5,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Document</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" /> -->
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="assets/css/variables.css" />
   <link rel="stylesheet" href="assets/css/main.css" />
   <link rel="stylesheet" href="assets/css/base.css" />
@@ -30,13 +34,13 @@
 <body>
   <announcement-bar></announcement-bar>
   <site-header transparent></site-header>
-  <hero-video src="/assets/video/video_banner.mp4" poster="/assets/img/hero-poster.jpg">
+  <hero-video src="/assets/video/video_banner.mp4">
     <div class="content-banner position-relative z-2">
-      <h1 class="hero-title text-white fw-normal text-center">
+      <h1 class="hero-title fg-white fw-normal text-center">
         Effortless design.<br />
         Iconic brands.
       </h1>
-      <p class="text-white m-4 text-center fw-normal" style="font-size: 18.9px; line-height: 30.24px;">
+      <p class="hero-para fg-white m-4 text-center fw-normal" style="font-size: 18.9px; line-height: 30.24px;">
         Fresh <em><strong>new styles</strong></em> you'll wear on repeat
       </p>
       <div class="d-flex justify-content-center gap-3">
@@ -46,7 +50,7 @@
     </div>
   </hero-video>
   <div class="message-store m-0 p-0 border-0">
-    <div class="container container-message-store">
+    <div class="container container-message-store  d-flex align-items-center justify-content-center">
       <div class="message msg1-store">
         <a href="/"><span class="tag-line">Free shipping on orders over $100</span></a>
       </div>
@@ -84,14 +88,14 @@
 
   <section class="symmetry-section-templ-collection">
     <div class="container">
-      <div class="collection-flex-layout d-flex flex-row flex-wrap align-items-stretch gap-5 gap-md-4">
+      <div class="collection-flex-layout d-flex flex-row flex-wrap align-items-stretch gap-5 md:gap-4">
         <div class="columns-collection">
           <div class="columns-collection-img">
             <a href="/">
               <img src="/assets/img/collection01.jpg" alt="" width="433" height="433" />
             </a>
           </div>
-          <div class="text-center mt-2 collection-content">
+          <div class="text-center  collection-content">
             <h3>Essentials</h3>
             <p>
               Everyones favourites, you'll wear on repeat. <br />New colours
@@ -105,7 +109,7 @@
               <img src="/assets/img/collection02.webp" alt="" width="433" height="433" />
             </a>
           </div>
-          <div class="text-center mt-2 collection-content">
+          <div class="text-center collection-content">
             <h3>New Knitwear Arrivals</h3>
             <p>
               100% extra-fine mulesing free Merino wool. <br />Just $99.
@@ -118,7 +122,7 @@
               <img src="/assets/img/collection03.webp" alt="" width="433" height="433" />
             </a>
           </div>
-          <div class="text-center mt-2 collection-content">
+          <div class="text-center  collection-content">
             <h3>The Cropped Jean</h3>
             <p>
               Way high. Way cute. And way, way flattering. <br />Introducing
@@ -135,7 +139,7 @@
       <source media="(max-width: 767.98px)" srcset="/assets/img/shop-looking-mobile.webp">
       <img src="/assets/img/shop-looking.jpg" alt="">
     </picture>
-    <div class="text-overplay-shop-looking">
+    <div class="text-overplay-shop-looking position-absolute">
       <div>
         Limited Edition
       </div>
@@ -147,8 +151,8 @@
       </p>
     </div>
 
-    <div class="slideshow-shop-looking">
-      <div class="slideshow-nav">
+    <div class="slideshow-shop-looking positon-absolute">
+      <div class="slideshow-nav d-flex justify-content-end">
         <button class="slideshow-nav-has-icon">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
             stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left" aria-hidden="true"
@@ -164,7 +168,7 @@
           </svg>
         </button>
       </div>
-      <div class="product-block">
+      <div class="product-block ">
         <div class="inner-block">
           <div class="inner-inner-block">
             <a href="/">
@@ -191,8 +195,8 @@
 
 
   <section class="symmetry-section-templ-marquee">
-    <div class="container-marqeen">
-      <span class="marquee-content">
+    <div class="container-marqeen d-flex justify-content-center align-items-center">
+      <span class="marquee-content d-flex align-items-center">
         <span class="marquee-item marquee-text">
           <a href="/">
             <span class="marquee-stencil">Shop</span>
@@ -202,7 +206,7 @@
         <span class="marquee-item marquee-img">
           <img src="/assets/img/salt-yard-scroll-banner.webp" alt="">
         </span>
-        <span class="marquee-item marquee-countdown">
+        <span class="marquee-item marquee-countdown d-inline-flex align-items-center">
           <span class="countdown-num js-hou">14</span>
           <span class="countdown-num js-min">14</span>
           <span class="countdown-num js-sec">14</span>
@@ -420,7 +424,7 @@
 
   </section>
 
-  <section class="symmetry-section-templ-grid-banner">
+  <section class="symmetry-section-templ-grid-banner grid grid-cols-2 gap-0">
     <a href="/">
       <div class="gbn-standee">
         <img src="assets/img/grid-bn1.webp" alt="">
@@ -607,7 +611,7 @@
   </section>
 
   <section class="symmetry-section-templ-reviews">
-    <div class="container slider-is-active">
+    <div class="container slider-is-active d-flex align-items-center">
       <div class="reviews-content-col">
         <div class="subheading-rw">From the people</div>
         <div class="review-text">
@@ -655,7 +659,7 @@
           </div>
           <div class="rwt-author"> — David F / Amsterdam</div>
         </div>
-        <div class="slideshow-nav-review-templ">
+        <div class="slideshow-nav-review-templ d-flex align-items-center">
           <button type="button" aria-label="Previous review">
             <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
               stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
@@ -708,7 +712,7 @@
       </div>
 
     </div>
-    <div class="grid-product-item-full-container">
+    <div class="grid-product-item-full-container ">
       <div class="featured-coll-slider-item ">
         <div class="image-product-fc">
           <div class="image-list">
@@ -987,7 +991,7 @@
   </section>
 
   <section class="symmetry-section-templ-partner">
-    <div class="container-partner">
+    <div class="container-partner d-flex align-items-center">
 
       <span class=" marquee-img">
         <img src="/assets/img/mar-item1.avif" alt="">
@@ -1360,9 +1364,9 @@
   </footer>
 
 
-  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8-alpha.2/dist/js/bootstrap.bundle.min.js"
+  <!-- <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8-alpha.2/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
-    crossorigin="anonymous"></script>
+    crossorigin="anonymous"></script> -->
   <script type="module" src="components/layout/announcementBar.js"></script>
   <script type="module" src="components/layout/site-header.js"></script>
   <script type="module" src="components/layout/hero-video.js"></script>
