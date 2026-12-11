@@ -220,25 +220,27 @@
     <div class="container-marqeen d-flex justify-content-center align-items-center">
 
       <infinite-marquee speed="60" pause-on-hover>
-        <span class="marquee-content d-flex align-items-center">
-          <span class="marquee-item marquee-text">
-            <a href="/">
-              <span class="marquee-stencil">Shop</span>
-              New Arrivals
-            </a>
-          </span>
-          <span class="marquee-item marquee-img">
-            <img src="/assets/img/salt-yard-scroll-banner.webp" alt="">
-          </span>
-          <span class="marquee-item marquee-countdown d-inline-flex align-items-center">
-            <span class="countdown-num js-hou">14</span>
-            <span class="countdown-num js-min">14</span>
-            <span class="countdown-num js-sec">14</span>
-          </span>
-          <span class="marquee-item marquee-img">
-            <img src="/assets/img/salt-yard-scroll-banner.webp" alt="">
-          </span>
-        </span>
+       <div data-marquee-track>
+           <span class="marquee-content d-flex align-items-center" data-marquee-group>
+             <span class="marquee-item marquee-text">
+               <a href="/">
+                 <span class="marquee-stencil">Shop</span>
+                 New Arrivals
+               </a>
+             </span>
+             <span class="marquee-item marquee-img">
+               <img src="/assets/img/salt-yard-scroll-banner.webp" alt="">
+             </span>
+             <span class="marquee-item marquee-countdown d-inline-flex align-items-center">
+               <span class="countdown-num js-hou">14</span>
+               <span class="countdown-num js-min">14</span>
+               <span class="countdown-num js-sec">14</span>
+             </span>
+             <span class="marquee-item marquee-img">
+               <img src="/assets/img/salt-yard-scroll-banner.webp" alt="">
+             </span>
+           </span>
+       </div>
       </infinite-marquee>
     </div>
   </section>
@@ -270,35 +272,43 @@
 
     </div>
     <div class="grid-product-item">
-      <div class="featured-coll-slider-item ">
+
+    <product-card-slide>
+      <div class="featured-coll-slider-item">
         <div class="image-product-fc">
           <div class="image-list">
 
             <a href="/" class="product-img-link">
               <img src="/assets/img/product01.webp" alt="" class="img-primary">
               <img src="/assets/img/product01.1.webp" alt="" class="img-secondary">
+              <img src="/assets/img/product02.1.webp" alt="">
+              <img src="/assets/img/product02.webp" alt="">
             </a>
 
             <div class="product-label">
               <span class="badge-label">New arrival</span>
             </div>
 
-            <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
-                height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            <button type="button" class="img-nav-btn img-nav-prev swiper-no-swiping" aria-label="Previous image">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
                 stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
                 aria-hidden="true" focusable="false" role="presentation">
                 <path d="m15 18-6-6 6-6"></path>
-              </svg></button>
-            <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
-                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
-                role="presentation">
-                <path d="m9 18 6-6-6-6"></path>
-              </svg></button>
+              </svg>
+            </button>
 
-            <button type="button" class="quick-buy-btn">Quick buy</button>
+            <button type="button" class="img-nav-btn img-nav-next swiper-no-swiping" aria-label="Next image">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-right"
+                aria-hidden="true" focusable="false" role="presentation">
+                <path d="m9 18 6-6-6-6"></path>
+              </svg>
+            </button>
+
+            <button type="button" class="quick-buy-btn swiper-no-swiping">Quick buy</button>
           </div>
         </div>
+
         <div class="product-detail-fc">
           <a href="/" class="product-info-link">
             <div class="product-vendor">Unrecorded</div>
@@ -308,14 +318,14 @@
               <span class="price-status">Pre-order</span>
             </div>
           </a>
+
           <div class="product-swatches">
-            <button type="button" class="swatch-item is-active">
+            <button type="button" class="swatch-item is-active swiper-no-swiping" data-img="/assets/img/product01.webp" data-img-secondary="/assets/img/product01.1.webp">
               <img src="/assets/img/product01-item-op.webp" alt="">
             </button>
-            <button type="button" class="swatch-item">
+            <button type="button" class="swatch-item swiper-no-swiping" data-img="/assets/img/product02.webp" data-img-secondary="/assets/img/product02.1.webp">
               <img src="/assets/img/product01.1-item-op.webp" alt="">
             </button>
-
           </div>
 
           <div class="product-sizes">
@@ -327,123 +337,201 @@
           </div>
         </div>
       </div>
-      <div class="featured-coll-slider-item ">
-        <div class="image-product-fc">
-          <div class="image-list">
+    </product-card-slide>
 
-            <a href="/" class="product-img-link">
-              <img src="/assets/img/product02.webp" alt="" class="img-primary">
-              <img src="/assets/img/product02.1.webp" alt="" class="img-secondary">
+
+    <product-card-slide>
+        <div class="featured-coll-slider-item ">
+          <div class="image-product-fc">
+            <div class="image-list">
+
+              <a href="/" class="product-img-link">
+                <img src="/assets/img/product02.webp" alt="" class="img-primary">
+                <img src="/assets/img/product02.1.webp" alt="" class="img-secondary">
+                <img src="/assets/img/product03.1.webp" alt="">
+                <img src="/assets/img/product01.webp" alt="">
+              </a>
+
+              <div class="product-label">
+                <span class="badge-label">New arrival</span>
+              </div>
+
+              <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
+                  height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
+                  aria-hidden="true" focusable="false" role="presentation">
+                  <path d="m15 18-6-6 6-6"></path>
+                </svg></button>
+              <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
+                  role="presentation">
+                  <path d="m9 18 6-6-6-6"></path>
+                </svg></button>
+
+              <button type="button" class="quick-buy-btn">Quick buy</button>
+            </div>
+          </div>
+          <div class="product-detail-fc">
+            <a href="/" class="product-info-link">
+              <div class="product-vendor">Unrecorded</div>
+              <h3 class="product-title">Worker Jacket</h3>
+              <div class="product-price">
+                <span class="price-amount">$165.00</span>
+                <span class="price-status">Pre-order</span>
+              </div>
             </a>
-
-            <div class="product-label">
-              <span class="badge-label">New arrival</span>
+            <div class="product-swatches">
+              <button type="radio" class="swatch-item is-active">
+                <img src="/assets/img/product02-item-op.webp" alt="">
+              </button>
+              <button type="radio" class="swatch-item">
+                <img src="/assets/img/product02.2-item-op.webp" alt="">
+              </button>
+              <button type="radio" class="swatch-item">
+                <img src="/assets/img/product02.3-item-op.webp" alt="">
+              </button>
+              <a href="/" class="swatch-more">+ 3 more</a>
             </div>
 
-            <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
-                height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
-                aria-hidden="true" focusable="false" role="presentation">
-                <path d="m15 18-6-6 6-6"></path>
-              </svg></button>
-            <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
-                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
-                role="presentation">
-                <path d="m9 18 6-6-6-6"></path>
-              </svg></button>
-
-            <button type="button" class="quick-buy-btn">Quick buy</button>
-          </div>
-        </div>
-        <div class="product-detail-fc">
-          <a href="/" class="product-info-link">
-            <div class="product-vendor">Unrecorded</div>
-            <h3 class="product-title">Worker Jacket</h3>
-            <div class="product-price">
-              <span class="price-amount">$165.00</span>
-              <span class="price-status">Pre-order</span>
+            <div class="product-sizes">
+              <span class="size-item">S</span>
+              <span class="size-item">M</span>
+              <span class="size-item">L</span>
+              <span class="size-item">XL</span>
+              <span class="size-item">XS</span>
             </div>
-          </a>
-          <div class="product-swatches">
-            <button type="button" class="swatch-item is-active">
-              <img src="/assets/img/product02-item-op.webp" alt="">
-            </button>
-            <button type="button" class="swatch-item">
-              <img src="/assets/img/product02.2-item-op.webp" alt="">
-            </button>
-            <button type="button" class="swatch-item">
-              <img src="/assets/img/product02.3-item-op.webp" alt="">
-            </button>
-            <a href="/" class="swatch-more">+ 3 more</a>
-          </div>
-
-          <div class="product-sizes">
-            <span class="size-item">S</span>
-            <span class="size-item">M</span>
-            <span class="size-item">L</span>
-            <span class="size-item">XL</span>
-            <span class="size-item">XS</span>
           </div>
         </div>
-      </div>
-      <div class="featured-coll-slider-item ">
-        <div class="image-product-fc">
-          <div class="image-list">
+    </product-card-slide>
 
-            <a href="/" class="product-img-link">
-              <img src="/assets/img/product03.webp" alt="" class="img-primary">
-              <img src="/assets/img/product03.1.webp" alt="" class="img-secondary">
+    <product-card-slide>
+        <div class="featured-coll-slider-item ">
+          <div class="image-product-fc">
+            <div class="image-list">
+
+              <a href="/" class="product-img-link">
+                <img src="/assets/img/product02.webp" alt="" class="img-primary">
+                <img src="/assets/img/product02.1.webp" alt="" class="img-secondary">
+                <img src="/assets/img/product02.1.webp" alt="">
+                <img src="/assets/img/product02.webp" alt="">
+              </a>
+
+              <div class="product-label">
+                <span class="badge-label">New arrival</span>
+              </div>
+
+              <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
+                  height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
+                  aria-hidden="true" focusable="false" role="presentation">
+                  <path d="m15 18-6-6 6-6"></path>
+                </svg></button>
+              <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
+                  role="presentation">
+                  <path d="m9 18 6-6-6-6"></path>
+                </svg></button>
+
+              <button type="button" class="quick-buy-btn">Quick buy</button>
+            </div>
+          </div>
+          <div class="product-detail-fc">
+            <a href="/" class="product-info-link">
+              <div class="product-vendor">Unrecorded</div>
+              <h3 class="product-title">Worker Jacket</h3>
+              <div class="product-price">
+                <span class="price-amount">$165.00</span>
+                <span class="price-status">Pre-order</span>
+              </div>
             </a>
-
-            <div class="product-label">
-              <span class="badge-label">New arrival</span>
+            <div class="product-swatches">
+              <button type="radio" class="swatch-item is-active">
+                <img src="/assets/img/product02-item-op.webp" alt="">
+              </button>
+              <button type="radio" class="swatch-item">
+                <img src="/assets/img/product02.2-item-op.webp" alt="">
+              </button>
+              <button type="radio" class="swatch-item">
+                <img src="/assets/img/product02.3-item-op.webp" alt="">
+              </button>
+              <a href="/" class="swatch-more">+ 3 more</a>
             </div>
 
-            <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
-                height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
-                aria-hidden="true" focusable="false" role="presentation">
-                <path d="m15 18-6-6 6-6"></path>
-              </svg></button>
-            <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
-                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
-                role="presentation">
-                <path d="m9 18 6-6-6-6"></path>
-              </svg></button>
-
-            <button type="button" class="quick-buy-btn">Quick buy</button>
-          </div>
-        </div>
-        <div class="product-detail-fc">
-          <a href="/" class="product-info-link">
-            <div class="product-vendor">Unrecorded</div>
-            <h3 class="product-title">Trucker Jacket Denim</h3>
-            <div class="product-price">
-              <span class="price-amount">$165.00</span>
-              <span class="price-status">Pre-order</span>
+            <div class="product-sizes">
+              <span class="size-item">S</span>
+              <span class="size-item">M</span>
+              <span class="size-item">L</span>
+              <span class="size-item">XL</span>
+              <span class="size-item">XS</span>
             </div>
-          </a>
-          <div class="product-swatches">
-            <button type="button" class="swatch-item is-active">
-              <img src="/assets/img/product02.3-item-op.webp" alt="">
-            </button>
-            <button type="button" class="swatch-item">
-              <img src="/assets/img/product03.1.webp" alt="">
-            </button>
-
-          </div>
-
-          <div class="product-sizes">
-            <span class="size-item">S</span>
-            <span class="size-item">M</span>
-            <span class="size-item">L</span>
-            <span class="size-item">XL</span>
-            <span class="size-item">XS</span>
           </div>
         </div>
-      </div>
+    </product-card-slide>
+
+     <product-card-slide>
+         <div class="featured-coll-slider-item ">
+           <div class="image-product-fc">
+             <div class="image-list">
+
+               <a href="/" class="product-img-link">
+                 <img src="/assets/img/product03.webp" alt="" class="img-primary">
+                 <img src="/assets/img/product03.1.webp" alt="" class="img-secondary">
+                 <img src="/assets/img/product01.1.webp" alt="">
+                 <img src="/assets/img/product02.1.webp" alt="">
+               </a>
+
+               <div class="product-label">
+                 <span class="badge-label">New arrival</span>
+               </div>
+
+               <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
+                   height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                   stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
+                   aria-hidden="true" focusable="false" role="presentation">
+                   <path d="m15 18-6-6 6-6"></path>
+                 </svg></button>
+               <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
+                   viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                   stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
+                   role="presentation">
+                   <path d="m9 18 6-6-6-6"></path>
+                 </svg></button>
+
+               <button type="button" class="quick-buy-btn">Quick buy</button>
+             </div>
+           </div>
+           <div class="product-detail-fc">
+             <a href="/" class="product-info-link">
+               <div class="product-vendor">Unrecorded</div>
+               <h3 class="product-title">Trucker Jacket Denim</h3>
+               <div class="product-price">
+                 <span class="price-amount">$165.00</span>
+                 <span class="price-status">Pre-order</span>
+               </div>
+             </a>
+             <div class="product-swatches">
+               <button type="radio" class="swatch-item is-active">
+                 <img src="/assets/img/product02.3-item-op.webp" alt="">
+               </button>
+               <button type="radio" class="swatch-item">
+                 <img src="/assets/img/product03.1.webp" alt="">
+               </button>
+
+             </div>
+
+             <div class="product-sizes">
+               <span class="size-item">S</span>
+               <span class="size-item">M</span>
+               <span class="size-item">L</span>
+               <span class="size-item">XL</span>
+               <span class="size-item">XS</span>
+             </div>
+           </div>
+         </div>
+     </product-card-slide>
+
     </div>
 
 
@@ -738,208 +826,219 @@
 
     </div>
     <div class="grid-product-item-full-container ">
-      <div class="featured-coll-slider-item ">
-        <div class="image-product-fc">
-          <div class="image-list">
 
-            <a href="/" class="product-img-link">
-              <img src="/assets/img/product02.webp" alt="" class="img-primary">
-              <img src="/assets/img/product02.1.webp" alt="" class="img-secondary">
+    <product-card-slide>
+        <div class="featured-coll-slider-item ">
+          <div class="image-product-fc">
+            <div class="image-list">
+
+              <a href="/" class="product-img-link">
+                <img src="/assets/img/product02.webp" alt="" class="img-primary">
+                <img src="/assets/img/product02.1.webp" alt="" class="img-secondary">
+                <img src="/assets/img/product03.webp" alt="">
+              </a>
+
+              <div class="product-label">
+                <span class="badge-label">New arrival</span>
+              </div>
+
+              <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
+                  height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
+                  aria-hidden="true" focusable="false" role="presentation">
+                  <path d="m15 18-6-6 6-6"></path>
+                </svg></button>
+              <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
+                  role="presentation">
+                  <path d="m9 18 6-6-6-6"></path>
+                </svg></button>
+
+              <button type="button" class="quick-buy-btn">Quick buy</button>
+            </div>
+          </div>
+          <div class="product-detail-fc">
+            <a href="/" class="product-info-link">
+
+              <h3 class="product-title mb-1">Worker Jacket</h3>
+              <div class="product-price mb-0">
+                <span class="price-amount">$165.00</span>
+                <span class="price-status">Pre-order</span>
+              </div>
             </a>
-
-            <div class="product-label">
-              <span class="badge-label">New arrival</span>
+            <div class="product-swatches" style="margin-top: 10px;">
+              <button type="radio" class="swatch-item is-active">
+                <img src="/assets/img/product02-item-op.webp" alt="">
+              </button>
+              <button type="radio" class="swatch-item">
+                <img src="/assets/img/product02.2-item-op.webp" alt="">
+              </button>
+              <button type="radio" class="swatch-item">
+                <img src="/assets/img/product02.3-item-op.webp" alt="">
+              </button>
+              <a href="/" class="swatch-more">+ 3 more</a>
             </div>
-
-            <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
-                height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
-                aria-hidden="true" focusable="false" role="presentation">
-                <path d="m15 18-6-6 6-6"></path>
-              </svg></button>
-            <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
-                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
-                role="presentation">
-                <path d="m9 18 6-6-6-6"></path>
-              </svg></button>
-
-            <button type="button" class="quick-buy-btn">Quick buy</button>
+            <div class="product-sizes">
+              <span class="size-item">S</span>
+              <span class="size-item">M</span>
+              <span class="size-item">L</span>
+              <span class="size-item">XL</span>
+              <span class="size-item">XS</span>
+            </div>
           </div>
         </div>
-        <div class="product-detail-fc">
-          <a href="/" class="product-info-link">
+    </product-card-slide>
+    <product-card-slide>
+        <div class="featured-coll-slider-item ">
+          <div class="image-product-fc">
+            <div class="image-list">
 
-            <h3 class="product-title mb-1">Worker Jacket</h3>
-            <div class="product-price mb-0">
-              <span class="price-amount">$165.00</span>
-              <span class="price-status">Pre-order</span>
+              <a href="/" class="product-img-link">
+                <img src="/assets/img/product03.webp" alt="" class="img-primary">
+                <img src="/assets/img/product03.1.webp" alt="" class="img-secondary">
+                <img src="/assets/img/product02.1.webp" alt="">
+              </a>
+
+              <div class="product-label">
+                <span class="badge-label sale-off">$11.00 off</span>
+              </div>
+
+              <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
+                  height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
+                  aria-hidden="true" focusable="false" role="presentation">
+                  <path d="m15 18-6-6 6-6"></path>
+                </svg></button>
+              <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
+                  role="presentation">
+                  <path d="m9 18 6-6-6-6"></path>
+                </svg></button>
+
+              <button type="button" class="quick-buy-btn">Quick buy</button>
             </div>
-          </a>
-          <div class="product-swatches" style="margin-top: 10px;">
-            <button type="button" class="swatch-item is-active">
-              <img src="/assets/img/product02-item-op.webp" alt="">
-            </button>
-            <button type="button" class="swatch-item">
-              <img src="/assets/img/product02.2-item-op.webp" alt="">
-            </button>
-            <button type="button" class="swatch-item">
-              <img src="/assets/img/product02.3-item-op.webp" alt="">
-            </button>
-            <a href="/" class="swatch-more">+ 3 more</a>
           </div>
-          <div class="product-sizes">
-            <span class="size-item">S</span>
-            <span class="size-item">M</span>
-            <span class="size-item">L</span>
-            <span class="size-item">XL</span>
-            <span class="size-item">XS</span>
-          </div>
-        </div>
-      </div>
+          <div class="product-detail-fc">
+            <a href="/" class="product-info-link">
 
-      <div class="featured-coll-slider-item ">
-        <div class="image-product-fc">
-          <div class="image-list">
-
-            <a href="/" class="product-img-link">
-              <img src="/assets/img/product03.webp" alt="" class="img-primary">
-              <img src="/assets/img/product03.1.webp" alt="" class="img-secondary">
-            </a>
-
-            <div class="product-label">
-              <span class="badge-label sale-off">$11.00 off</span>
-            </div>
-
-            <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
-                height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
-                aria-hidden="true" focusable="false" role="presentation">
-                <path d="m15 18-6-6 6-6"></path>
-              </svg></button>
-            <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
-                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
-                role="presentation">
-                <path d="m9 18 6-6-6-6"></path>
-              </svg></button>
-
-            <button type="button" class="quick-buy-btn">Quick buy</button>
-          </div>
-        </div>
-        <div class="product-detail-fc">
-          <a href="/" class="product-info-link">
-
-            <h3 class="product-title mb-1">Trucker Jacket Denim</h3>
-            <div class="product-price mb-0">
-              <span class="price-amount current-price">$99.00</span>
-              <span class="sale-price">$110.00</span>
-              <span class="price-status sale-status">Sale</span>
-            </div>
-          </a>
-
-
-          <div class="product-sizes">
-            <span class="size-item">S</span>
-            <span class="size-item">M</span>
-            <span class="size-item">L</span>
-            <span class="size-item">XL</span>
-            <span class="size-item">XS</span>
-          </div>
-        </div>
-      </div>
-      <div class="featured-coll-slider-item ">
-        <div class="image-product-fc">
-          <div class="image-list">
-
-            <a href="/" class="product-img-link">
-              <img src="/assets/img/demin1.webp" alt="" class="img-primary">
-              <img src="/assets/img/demin2.avif" alt="" class="img-secondary">
+              <h3 class="product-title mb-1">Trucker Jacket Denim</h3>
+              <div class="product-price mb-0">
+                <span class="price-amount current-price">$99.00</span>
+                <span class="sale-price">$110.00</span>
+                <span class="price-status sale-status">Sale</span>
+              </div>
             </a>
 
 
-            <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
-                height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
-                aria-hidden="true" focusable="false" role="presentation">
-                <path d="m15 18-6-6 6-6"></path>
-              </svg></button>
-            <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
-                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
-                role="presentation">
-                <path d="m9 18 6-6-6-6"></path>
-              </svg></button>
-
-            <button type="button" class="quick-buy-btn">Quick buy</button>
-          </div>
-        </div>
-        <div class="product-detail-fc">
-          <a href="/" class="product-info-link">
-
-            <h3 class="product-title mb-1">Trucker Jacket Denim</h3>
-            <div class="product-price mb-0">
-              <span class="price-amount">$165.00</span>
-              <span class="price-status sold-out">Sold out</span>
+            <div class="product-sizes">
+              <span class="size-item">S</span>
+              <span class="size-item">M</span>
+              <span class="size-item">L</span>
+              <span class="size-item">XL</span>
+              <span class="size-item">XS</span>
             </div>
-          </a>
-
-
-          <div class="product-sizes">
-            <span class="size-item">S</span>
-            <span class="size-item">M</span>
-            <span class="size-item">L</span>
-            <span class="size-item">XL</span>
-            <span class="size-item">XS</span>
           </div>
         </div>
-      </div>
-      <div class="featured-coll-slider-item ">
-        <div class="image-product-fc">
-          <div class="image-list">
+    </product-card-slide>
+    <product-card-slide>
+        <div class="featured-coll-slider-item ">
+          <div class="image-product-fc">
+            <div class="image-list">
 
-            <a href="/" class="product-img-link">
-              <img src="/assets/img/demin4.avif" alt="" class="img-primary">
-              <img src="/assets/img/demin3.avif" alt="" class="img-secondary">
+              <a href="/" class="product-img-link">
+                <img src="/assets/img/demin1.webp" alt="" class="img-primary">
+                <img src="/assets/img/demin2.avif" alt="" class="img-secondary">
+                <img src="/assets/img/product01-item-op.webp" alt="">
+              </a>
+
+
+              <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
+                  height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
+                  aria-hidden="true" focusable="false" role="presentation">
+                  <path d="m15 18-6-6 6-6"></path>
+                </svg></button>
+              <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
+                  role="presentation">
+                  <path d="m9 18 6-6-6-6"></path>
+                </svg></button>
+
+              <button type="button" class="quick-buy-btn">Quick buy</button>
+            </div>
+          </div>
+          <div class="product-detail-fc">
+            <a href="/" class="product-info-link">
+
+              <h3 class="product-title mb-1">Trucker Jacket Denim</h3>
+              <div class="product-price mb-0">
+                <span class="price-amount">$165.00</span>
+                <span class="price-status sold-out">Sold out</span>
+              </div>
             </a>
-            <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
-                height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
-                aria-hidden="true" focusable="false" role="presentation">
-                <path d="m15 18-6-6 6-6"></path>
-              </svg></button>
-            <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
-                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
-                role="presentation">
-                <path d="m9 18 6-6-6-6"></path>
-              </svg></button>
 
-            <button type="button" class="quick-buy-btn">Quick buy</button>
-          </div>
-        </div>
-        <div class="product-detail-fc">
-          <a href="/" class="product-info-link">
-            <h3 class="product-title mb-1">Trucker Jacket Denim</h3>
-            <div class="product-price mb-0">
-              <span class="price-amount">$165.00</span>
-              <span class="price-status sold-out">Sold out</span>
+
+            <div class="product-sizes">
+              <span class="size-item">S</span>
+              <span class="size-item">M</span>
+              <span class="size-item">L</span>
+              <span class="size-item">XL</span>
+              <span class="size-item">XS</span>
             </div>
-          </a>
-
-
-          <div class="product-sizes">
-            <span class="size-item">S</span>
-            <span class="size-item">M</span>
-            <span class="size-item">L</span>
-            <span class="size-item">XL</span>
-            <span class="size-item">XS</span>
           </div>
         </div>
-      </div>
+    </product-card-slide>
+    <product-card-slide>
+        <div class="featured-coll-slider-item ">
+          <div class="image-product-fc">
+            <div class="image-list">
+
+              <a href="/" class="product-img-link">
+                <img src="/assets/img/demin4.avif" alt="" class="img-primary">
+                <img src="/assets/img/demin3.avif" alt="" class="img-secondary">
+                <img src="/assets/img/product01.1.webp" alt="">
+              </a>
+              <button type="button" class="img-nav-btn img-nav-prev" aria-label="Previous image"><svg width="24"
+                  height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" class="icon feather feather-chevron-left"
+                  aria-hidden="true" focusable="false" role="presentation">
+                  <path d="m15 18-6-6 6-6"></path>
+                </svg></button>
+              <button type="button" class="img-nav-btn img-nav-next" aria-label="Next image"> <svg width="24" height="24"
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" class="icon feather feather-chevron-right" aria-hidden="true" focusable="false"
+                  role="presentation">
+                  <path d="m9 18 6-6-6-6"></path>
+                </svg></button>
+
+              <button type="button" class="quick-buy-btn">Quick buy</button>
+            </div>
+          </div>
+          <div class="product-detail-fc">
+            <a href="/" class="product-info-link">
+              <h3 class="product-title mb-1">Trucker Jacket Denim</h3>
+              <div class="product-price mb-0">
+                <span class="price-amount">$165.00</span>
+                <span class="price-status sold-out">Sold out</span>
+              </div>
+            </a>
+
+
+            <div class="product-sizes">
+              <span class="size-item">S</span>
+              <span class="size-item">M</span>
+              <span class="size-item">L</span>
+              <span class="size-item">XL</span>
+              <span class="size-item">XS</span>
+            </div>
+          </div>
+        </div>
+    </product-card-slide>
+
     </div>
-
-
   </section>
 
   <section class="symmetry-section-templ-ig-follow">
@@ -1017,37 +1116,37 @@
 
   <section class="symmetry-section-templ-partner">
     <infinite-marquee speed="60" pause-on-hover>
-      <div class="container-partner d-flex align-items-center">
+        <div data-marquee-track>
+            <div class="container-partner d-flex align-items-center" data-marquee-group>
 
-        <span class=" marquee-img">
-          <img src="/assets/img/mar-item1.avif" alt="">
-        </span>
-        <span class=" marquee-img">
-          <img src="/assets/img/mar-item2.avif" alt="">
-        </span>
-        <span class="marquee-img">
-          <img src="/assets/img/mar-item3.avif" alt="">
-        </span>
-        <span class=" marquee-img">
-          <img src="/assets/img/mar-item4.jxl" alt="">
-        </span>
+              <span class=" marquee-img">
+                <img src="/assets/img/mar-item1.avif" alt="">
+              </span>
+              <span class=" marquee-img">
+                <img src="/assets/img/mar-item2.avif" alt="">
+              </span>
+              <span class="marquee-img">
+                <img src="/assets/img/mar-item3.avif" alt="">
+              </span>
+              <span class=" marquee-img">
+                <img src="/assets/img/mar-item4.jxl" alt="">
+              </span>
 
-        <span class=" marquee-img">
-          <img src="/assets/img/mar-item1.avif" alt="">
-        </span>
-        <span class=" marquee-img">
-          <img src="/assets/img/mar-item2.avif" alt="">
-        </span>
-        <span class="marquee-img">
-          <img src="/assets/img/mar-item3.avif" alt="">
-        </span>
-        <span class=" marquee-img">
-          <img src="/assets/img/mar-item4.jxl" alt="">
-        </span>
-      </div>
+              <span class=" marquee-img">
+                <img src="/assets/img/mar-item1.avif" alt="">
+              </span>
+              <span class=" marquee-img">
+                <img src="/assets/img/mar-item2.avif" alt="">
+              </span>
+              <span class="marquee-img">
+                <img src="/assets/img/mar-item3.avif" alt="">
+              </span>
+              <span class=" marquee-img">
+                <img src="/assets/img/mar-item4.jxl" alt="">
+              </span>
+            </div>
+        </div>
     </infinite-marquee>
-
-
   </section>
   <section class="symmetry-section-templ-address">
     <div class="container">
@@ -1402,6 +1501,11 @@
   <script type="module" src="components/CTA/cta-button.js"></script>
   <script type="module" src="/assets/js/marquee.js"></script>
   <script src="assets/js/countdown-timer.js"></script>
+  <script src="assets/js/slider-product.js"></script>
+
+
+  <script src="https://unpkg.com/embla-carousel/embla-carousel.umd.js"></script>
+  <script src="https://unpkg.com/embla-carousel-auto-scroll/embla-carousel-auto-scroll.umd.js"></script>
 </body>
 
 </html>
