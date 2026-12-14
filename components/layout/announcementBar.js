@@ -115,7 +115,7 @@ class AnnouncementBar extends HTMLElement {
       
    `
 
-    // Đồng bộ chiều cao bar vào biến CSS để site-header dính ngay bên dưới
+
     const setHeight = () =>
       document.documentElement.style.setProperty('--announcement-h', `${this.offsetHeight}px`);
     setHeight();

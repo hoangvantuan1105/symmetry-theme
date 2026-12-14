@@ -203,7 +203,7 @@ class SiteHeader extends HTMLElement {
     ).join('');
 
 
-  
+
 
     return `
       <div class="sh-mega">
@@ -221,9 +221,9 @@ class SiteHeader extends HTMLElement {
   }
 
 cardsHTML(cards) {
-  const items = Array.isArray(cards) ? cards : cards.items;   
-  const ratio = cards.ratio || 'wide';                     
-  const perRow = Math.min(items.length, 6);               
+  const items = Array.isArray(cards) ? cards : cards.items;
+  const ratio = cards.ratio || 'wide';
+  const perRow = Math.min(items.length, 6);
 
   return `
     <div class="sh-mega">
@@ -240,11 +240,11 @@ cardsHTML(cards) {
     return `
       <a href="${c.href}" class="sh-card sh-card--${ratio}">
         <img src="${c.image}" alt="${c.text}" loading="lazy">
-        <span>${c.text}</span>
+        <span class="sh-m-text">${c.text}</span>
       </a>
     `;
   }
- 
+
 
   bindMenu() {
     this.querySelectorAll('.sh-item').forEach((item) => {
